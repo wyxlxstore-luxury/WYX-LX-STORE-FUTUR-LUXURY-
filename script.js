@@ -190,5 +190,4 @@ addEventListener("resize",resize);resize();draw();
 })();
                                                                                                                                                                                     
 // Seasonal digital snow
-const snow=document.getElementById("snow");
-if snow for(let i=0;i<32;i++){const f=document.createElement("span");f.className="flake";f.textContent=Math.random()>.5?"✦":"❄";f.style.left=Math.random()*100+"%";f.style.fontSize=(8+Math.random()*12)+"px";f.style.animationDuration=(9+Math.random()*15)+"s";f.style.animationDelay=(-Math.random()*20)+"s";snow.appendChild(f)}
+const snow=document.getElementById("snow"); for(let i=0;i<32;i++){const f=document.createElement("span");f.className="flake";f.textContent=Math.random()>.5?"✦":"❄";f.style.left=Math.random()*100+"%";f.style.fontSize=(8+Math.random()*12)+"px";f.style.animationDuration=(9+Math.random()*15)+"s";f.style.animationDelay=(-Math.random()*20)+"s";snow.appendChild(f)}
